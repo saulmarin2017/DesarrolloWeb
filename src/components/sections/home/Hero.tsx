@@ -37,6 +37,7 @@ export function Hero() {
             aria-hidden={i !== index}
             className={cn(
               'absolute inset-0 h-full w-full object-cover transition-opacity duration-1000 motion-reduce:transition-none',
+              i === 1 && 'object-top',
               i === index ? 'opacity-100' : 'opacity-0',
             )}
           />
