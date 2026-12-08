@@ -1,22 +1,22 @@
 export const heroSlides = [
   {
-    src: '/images/hero-trust.jpeg',
-    alt: 'Centro de operaciones con tableros de monitoreo',
+    src: '/images/hero-publico-digital.jpg',
+    alt: 'Equipo de operaciones supervisa una red digital en un centro de monitoreo',
     label: 'PÚBLICO DIGITAL',
   },
   {
-    src: '/images/hero-industria.jpeg',
-    alt: 'Línea de producción automatizada',
-    label: 'TRANSFORMACIÓN EMPRESARIAL',
-  },
-  {
-    src: '/images/hero-innovation.jpeg',
-    alt: 'Laboratorio de innovación con prototipos electrónicos',
+    src: '/images/hero-saas.jpg',
+    alt: 'Profesional trabaja con software empresarial desde una computadora portátil',
     label: 'PLATAFORMAS SaaS',
   },
   {
-    src: '/images/hero-lab.jpeg',
-    alt: 'Taller de Innovation Lab',
+    src: '/images/hero-transformacion-empresarial.jpg',
+    alt: 'Equipo analiza indicadores y datos de negocio en pantallas',
+    label: 'TRANSFORMACIÓN EMPRESARIAL',
+  },
+  {
+    src: '/images/hero-innovation-lab.jpg',
+    alt: 'Equipo de innovación revisa sistemas de inteligencia artificial',
     label: 'INNOVATION LAB',
   },
-] 
+]

@@ -39,6 +39,46 @@
       1792
     ]
   },
+  "/images/carrusel-hero/Slides_ Navasoft_-01": {
+    "width": 2667,
+    "height": 1500,
+    "widths": [
+      480,
+      768,
+      1280,
+      1920
+    ]
+  },
+  "/images/carrusel-hero/Slides_ Navasoft_-02": {
+    "width": 2667,
+    "height": 1500,
+    "widths": [
+      480,
+      768,
+      1280,
+      1920
+    ]
+  },
+  "/images/carrusel-hero/Slides_ Navasoft_-03": {
+    "width": 2667,
+    "height": 1500,
+    "widths": [
+      480,
+      768,
+      1280,
+      1920
+    ]
+  },
+  "/images/carrusel-hero/Slides_ Navasoft_-04": {
+    "width": 2667,
+    "height": 1500,
+    "widths": [
+      480,
+      768,
+      1280,
+      1920
+    ]
+  },
   "/images/clientes/ArcelorMittal-Logo": {
     "width": 3840,
     "height": 2160,
@@ -273,6 +313,16 @@
       1920
     ]
   },
+  "/images/hero-innovation-lab": {
+    "width": 2667,
+    "height": 1500,
+    "widths": [
+      480,
+      768,
+      1280,
+      1920
+    ]
+  },
   "/images/hero-innovation": {
     "width": 1792,
     "height": 1008,
@@ -286,6 +336,36 @@
   "/images/hero-lab": {
     "width": 1920,
     "height": 1280,
+    "widths": [
+      480,
+      768,
+      1280,
+      1920
+    ]
+  },
+  "/images/hero-publico-digital": {
+    "width": 2667,
+    "height": 1500,
+    "widths": [
+      480,
+      768,
+      1280,
+      1920
+    ]
+  },
+  "/images/hero-saas": {
+    "width": 2667,
+    "height": 1500,
+    "widths": [
+      480,
+      768,
+      1280,
+      1920
+    ]
+  },
+  "/images/hero-transformacion-empresarial": {
+    "width": 2667,
+    "height": 1500,
     "widths": [
       480,
       768,
