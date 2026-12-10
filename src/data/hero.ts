@@ -5,7 +5,7 @@ export const heroSlides = [
     label: 'PÚBLICO DIGITAL',
   },
   {
-    src: '/images/hero-saas.jpg',
+    src: '/images/hero-saas-imagen2.jpg',
     alt: 'Profesional trabaja con una computadora portátil en una oficina moderna',
     label: 'PLATAFORMAS SaaS',
   },
