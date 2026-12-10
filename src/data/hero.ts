@@ -6,7 +6,7 @@ export const heroSlides = [
   },
   {
     src: '/images/hero-saas.jpg',
-    alt: 'Profesional trabaja con software empresarial desde una computadora portátil',
+    alt: 'Profesional trabaja con una computadora portátil en una oficina moderna',
     label: 'PLATAFORMAS SaaS',
   },
   {
